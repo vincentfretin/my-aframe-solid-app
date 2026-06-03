@@ -11,7 +11,13 @@
     "prettier": "prettier --write 'src/**/*.ts?' '*.md' index.html",
     "preview": "vite preview"
   },
+  "overrides": {
+    "three": "vincentfretin/three.js#214d5598da5eedbfd53a08e4017dceef07d87560"
+  },
   "dependencies": {
+    "@sparkjsdev/spark": "^2.1.0",
+    "aframe": "aframevr/aframe#6ae014739b023ad2f2d65c046239c2f271838196",
+    "three": "vincentfretin/three.js#214d5598da5eedbfd53a08e4017dceef07d87560",
     "@solidjs/meta": "^0.29.4",
     "@solidjs/router": "^0.15.3",
     "networked-aframe": "^0.14.0",
