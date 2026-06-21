@@ -9,31 +9,36 @@
     "build": "tsc -b && vite build",
     "deploy": "npm run build && gh-pages -d dist",
     "prettier": "prettier --write 'src/**/*.ts?' '*.md' index.html",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "vitest run"
   },
   "overrides": {
     "three": "vincentfretin/three.js#214d5598da5eedbfd53a08e4017dceef07d87560"
   },
   "dependencies": {
-    "@sparkjsdev/spark": "^2.1.0",
-    "aframe": "aframevr/aframe#6ae014739b023ad2f2d65c046239c2f271838196",
-    "three": "vincentfretin/three.js#214d5598da5eedbfd53a08e4017dceef07d87560",
     "@solidjs/meta": "^0.29.4",
     "@solidjs/router": "^0.15.3",
+    "@sparkjsdev/spark": "^2.1.0",
+    "aframe": "aframevr/aframe#6ae014739b023ad2f2d65c046239c2f271838196",
     "networked-aframe": "^0.14.0",
-    "solid-js": "^1.9.4"
+    "solid-js": "^1.9.4",
+    "three": "vincentfretin/three.js#214d5598da5eedbfd53a08e4017dceef07d87560"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.0.6",
     "@vitejs/plugin-basic-ssl": "^1.2.0",
+    "@vitest/browser": "^4.1.8",
+    "@vitest/browser-playwright": "^4.1.8",
     "concurrently": "^9.1.2",
     "gh-pages": "^6.3.0",
+    "playwright": "^1.60.0",
     "prettier": "^3.5.0",
     "prettier-plugin-tailwindcss": "^0.6.11",
     "tailwindcss": "^4.0.6",
     "typescript": "~5.7.2",
     "vite": "^6.1.0",
-    "vite-plugin-solid": "^2.11.0"
+    "vite-plugin-solid": "^2.11.0",
+    "vitest": "^4.1.8"
   },
   "engines": {
     "node": ">=16"
